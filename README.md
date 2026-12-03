@@ -5,7 +5,7 @@ Taller de Diseño de Interfaces · Universidad Adolfo Ibáñez · 2026 · Prof. 
 **Autor:** Pedro Claro
 
 ▶️ **Ver proyecto:** https://pclarow.github.io/Interfaz-1-Electrodomesticos/  
-🎬 **Video demostrativo:** _en preparación (se publica en el portafolio y aquí)_  
+🎬 **Video demostrativo:** https://pclarow.github.io/videos-proyectos/videos-livianos/analisis-freidora.mp4  
 📁 **Portafolio:** https://pclarow.github.io/Portafolio-Pedro-Claro/
 
 ![Lámina de análisis](lamina_freidora_oster.png)
